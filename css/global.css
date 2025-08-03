@@ -1,0 +1,114 @@
+body {
+    font-family: 'Arial', sans-serif;
+}
+
+.chemical-composition {
+    margin: 20px 0;
+}
+/* .chemical-formula {
+    font-style: italic;
+}
+.chemical-formula sub {
+    font-size: smaller;
+    vertical-align: sub;
+} */
+.chemical-formula {
+    font-style: italic;
+    /* font-weight: bold; */
+}
+
+
+.news-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 16px;
+    cursor: pointer;
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+.news-item:hover {
+    background-color: #f0f0f0;
+}
+.news-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-right: 16px;
+}
+.news-content {
+    flex: 1;
+}
+.news-content-image{
+    max-width: 700px; ;
+    max-height: 700px;
+    margin-top: 5px;
+}
+/* Responsive styles */
+/* @media (max-width: 768px) {
+    .news-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .news-image {
+        width: 100%;
+        height: auto;
+        margin-right: 0;
+        margin-bottom: 16px;
+    }
+   
+    
+} */
+ /*Responsive styles*/
+ @media (max-width:700px){
+    .news-content-image{
+        width: 100%;
+        max-width: 500px; ;
+        max-height: 500px;
+        margin-top: 5px;
+        }
+ }
+ video {
+    max-width: 30%;
+    height: auto;
+  }
+  .new10 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .video-section {
+    flex: 1;
+    margin-right: 20px;
+  }
+  .text-section {
+    flex: 1;
+    line-height: 40px;
+    font-size: 20px;
+  }
+  video {
+    width: 70%; /* Đảm bảo video vừa với phần bố cục */
+    height: auto;
+  }
+  .content-wrapper {
+    display: flex;
+    gap: 20px;
+}
+
+.content-left, .content-right {
+    flex: 1;
+}
+
+.video video {
+    max-width: 100%;
+    height: auto;
+}
+
+.content-right p {
+    margin: 5px 0;
+    font-size: 25px;
+}
+
+
